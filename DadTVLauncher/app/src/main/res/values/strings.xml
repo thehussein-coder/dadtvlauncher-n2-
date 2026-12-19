@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Home</string>
+    <string name="title_quick_access">Quick Access</string>
+    <string name="title_all_apps">All Apps</string>
+    <string name="card_movies">Movies &amp; TV</string>
+    <string name="card_player">Video Player</string>
+    <string name="card_youtube">YouTube</string>
+    <string name="card_installer">Install Apps</string>
+    <string name="card_settings">TV Settings</string>
+    <string name="status_checking">Checking network…</string>
+    <string name="installer_title">Install Apps (USB &amp; Downloads)</string>
+    <string name="installer_empty">No APK files found in Downloads or USB storage. Plug in a USB drive containing .apk files and press Back to refresh.</string>
+</resources>
